@@ -1,0 +1,47 @@
+StreamFlix Project – SQL Data Import Issue Report
+
+Project Overview
+
+Project Name: StreamFlix Content Analytics
+
+Database: MySQL – streamflix
+
+Data Import Status
+
+The following tables have the indicated import status:
+
+Table	Status
+subscribers	Data available
+titles	388 records imported
+watch_history	Import unsuccessful
+ratings	No records imported
+reviews	No records imported
+watchlist	No records imported
+
+Issue Description
+
+During the import of watch_history.csv into MySQL Workbench, date format errors occurred in the watch_date column.
+
+Despite attempts to correct the date format, the import was unsuccessful. The import process was discontinued to avoid further data inconsistencies.
+
+The ratings, reviews and watchlist tables also remain without imported records.
+
+SQL Analysis Completed
+
+The following analytical queries were executed successfully:
+
+1. Q9 – Subscriber Active Rate and Churn Rate Analysis
+2. Q10 – Monthly Recurring Revenue (MRR) and Average Revenue Per User (ARPU)
+3. Q12 – Content Investment Efficiency by Genre
+
+Limitations
+
+* Q1 to Q8 depend on watch_history data and cannot provide meaningful results without imported records.
+* Q11 depends on watchlist data and cannot provide meaningful results without imported records.
+* Ratings and reviews analysis remains pending due to unavailable records.
+
+Conclusion
+
+The StreamFlix SQL analysis was completed to the extent supported by the available database records. Data import limitations have been documented transparently.
+
+Project Status: Partially completed due to CSV data import issues.
